@@ -1,0 +1,228 @@
+# Copyright (C) 2026 Fixora Labs
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Fixora Autoload Guard 1.0.1\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/fixora-autoload-guard\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-10-16T19:20:23+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: fixora-autoload-guard\n"
+
+#. Plugin Name of the plugin
+#: fixora-autoload-guard.php
+msgid "Fixora Autoload Guard"
+msgstr ""
+
+#. Description of the plugin
+#: fixora-autoload-guard.php
+msgid "Find and fix autoload bloat. See which options load on every page view, safely switch off autoload on the heavy ones, and sweep expired transients before Site Health starts complaining."
+msgstr ""
+
+#. Author of the plugin
+#: fixora-autoload-guard.php
+msgid "Fixora Labs"
+msgstr ""
+
+#: includes/class-fixoaugu-admin.php:17
+#: includes/class-fixoaugu-admin.php:18
+#: includes/class-fixoaugu-admin.php:119
+msgid "Autoload Guard"
+msgstr ""
+
+#: includes/class-fixoaugu-admin.php:35
+msgid "Scan now"
+msgstr ""
+
+#: includes/class-fixoaugu-admin.php:93
+msgid "You do not have permission to access this page."
+msgstr ""
+
+#: includes/class-fixoaugu-admin.php:106
+msgid "Healthy"
+msgstr ""
+
+#: includes/class-fixoaugu-admin.php:110
+msgid "Overloaded"
+msgstr ""
+
+#: includes/class-fixoaugu-admin.php:113
+msgid "Getting heavy"
+msgstr ""
+
+#: includes/class-fixoaugu-admin.php:121
+msgid "Every autoloaded option is loaded into memory on each page view. Keep this number small and your whole site gets faster."
+msgstr ""
+
+#: includes/class-fixoaugu-admin.php:126
+msgid "Autoloaded data"
+msgstr ""
+
+#. translators: %s: number of options
+#: includes/class-fixoaugu-admin.php:134
+#, php-format
+msgid "%s option"
+msgid_plural "%s options"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-fixoaugu-admin.php:140
+msgid "Autoload size versus the 800 KB warning threshold"
+msgstr ""
+
+#: includes/class-fixoaugu-admin.php:144
+msgid "Site Health starts warning around 800 KB of autoloaded data."
+msgstr ""
+
+#: includes/class-fixoaugu-admin.php:149
+msgid "Expired transients"
+msgstr ""
+
+#: includes/class-fixoaugu-admin.php:151
+msgid "Expired cache entries still sitting in your database."
+msgstr ""
+
+#: includes/class-fixoaugu-admin.php:155
+msgid "Delete all expired transients? This cannot be undone."
+msgstr ""
+
+#: includes/class-fixoaugu-admin.php:156
+msgid "Delete expired transients"
+msgstr ""
+
+#: includes/class-fixoaugu-admin.php:159
+msgid "Clean"
+msgstr ""
+
+#: includes/class-fixoaugu-admin.php:164
+msgid "Largest options"
+msgstr ""
+
+#: includes/class-fixoaugu-admin.php:166
+msgid "Switch off autoload for options your site does not need on every page. Options stay in the list either way, so you can always switch them back on. Core options are protected and cannot be changed."
+msgstr ""
+
+#: includes/class-fixoaugu-admin.php:172
+msgid "Option"
+msgstr ""
+
+#: includes/class-fixoaugu-admin.php:173
+msgid "Size"
+msgstr ""
+
+#: includes/class-fixoaugu-admin.php:174
+msgid "Type"
+msgstr ""
+
+#: includes/class-fixoaugu-admin.php:175
+msgid "Autoload"
+msgstr ""
+
+#: includes/class-fixoaugu-admin.php:191
+msgid "Core option: kept autoloaded for safety."
+msgstr ""
+
+#: includes/class-fixoaugu-admin.php:192
+msgid "Protected"
+msgstr ""
+
+#: includes/class-fixoaugu-admin.php:195
+msgid "On"
+msgstr ""
+
+#: includes/class-fixoaugu-admin.php:198
+msgid "Switch off"
+msgstr ""
+
+#: includes/class-fixoaugu-admin.php:201
+msgid "Off"
+msgstr ""
+
+#: includes/class-fixoaugu-admin.php:204
+msgid "Switch on"
+msgstr ""
+
+#: includes/class-fixoaugu-admin.php:213
+msgid "Showing the 100 largest options. Switching autoload off never deletes data — the option is still available when requested."
+msgstr ""
+
+#: includes/class-fixoaugu-admin.php:233
+msgid "Autoload switched off. That option will no longer load on every page view."
+msgstr ""
+
+#: includes/class-fixoaugu-admin.php:236
+msgid "Autoload switched on."
+msgstr ""
+
+#: includes/class-fixoaugu-admin.php:239
+msgid "Could not change that option. It may be protected or no longer exist."
+msgstr ""
+
+#. translators: %d: number of deleted transients
+#: includes/class-fixoaugu-admin.php:246
+#, php-format
+msgid "%d expired transient deleted."
+msgid_plural "%d expired transients deleted."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-fixoaugu-scanner.php:296
+msgid "Transient"
+msgstr ""
+
+#: includes/class-fixoaugu-scanner.php:300
+msgid "Theme"
+msgstr ""
+
+#: includes/class-fixoaugu-scanner.php:303
+msgid "Plugin / Core"
+msgstr ""
+
+#: includes/class-fixoaugu-site-health.php:20
+msgid "Autoloaded options size"
+msgstr ""
+
+#. translators: %s: formatted byte size
+#: includes/class-fixoaugu-site-health.php:40
+#, php-format
+msgid "Autoloaded data is %s"
+msgstr ""
+
+#: includes/class-fixoaugu-site-health.php:45
+msgid "Performance"
+msgstr ""
+
+#. translators: %s: formatted byte size
+#: includes/class-fixoaugu-site-health.php:52
+#, php-format
+msgid "%s of options data loads into memory on every page view. Autoload Guard keeps this lean."
+msgstr ""
+
+#: includes/class-fixoaugu-site-health.php:59
+msgid "Open Autoload Guard"
+msgstr ""
+
+#. translators: %s: formatted byte size
+#: includes/class-fixoaugu-site-health.php:68
+#, php-format
+msgid "Autoloaded data is too large (%s)"
+msgstr ""
+
+#: includes/class-fixoaugu-site-health.php:73
+msgid "Your autoloaded options exceed the healthy threshold. Every page view loads all of this into memory. Open Autoload Guard to switch off autoload on the heaviest options."
+msgstr ""
+
+#. translators: %s: formatted byte size
+#: includes/class-fixoaugu-site-health.php:79
+#, php-format
+msgid "Autoloaded data is getting heavy (%s)"
+msgstr ""
+
+#: includes/class-fixoaugu-site-health.php:84
+msgid "Your autoloaded options are growing. Review the heaviest ones in Autoload Guard before they start slowing down the site."
+msgstr ""

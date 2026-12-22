@@ -1,0 +1,74 @@
+/* Fixora Autoload Guard admin styles */
+
+.fixoaugu-wrap .description {
+	max-width: 72em;
+}
+
+.fixoaugu-cards {
+	display: flex;
+	gap: 20px;
+	flex-wrap: wrap;
+	margin: 20px 0;
+}
+
+.fixoaugu-card {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+	padding: 16px 20px;
+	min-width: 280px;
+	flex: 1 1 300px;
+}
+
+.fixoaugu-card h2 {
+	margin-top: 0;
+	font-size: 14px;
+}
+
+.fixoaugu-big {
+	font-size: 32px;
+	font-weight: 600;
+	margin: 8px 0;
+	line-height: 1.2;
+}
+
+.fixoaugu-meter {
+	height: 10px;
+	background: #f0f0f1;
+	border-radius: 5px;
+	overflow: hidden;
+	margin: 12px 0;
+}
+
+.fixoaugu-meter-fill {
+	height: 100%;
+	border-radius: 5px;
+	transition: width 0.4s ease;
+}
+
+.fixoaugu-meter-good { background: #00a32a; }
+.fixoaugu-meter-warning { background: #dba617; }
+.fixoaugu-meter-critical { background: #d63638; }
+
+.fixoaugu-badge {
+	display: inline-block;
+	padding: 2px 10px;
+	border-radius: 10px;
+	font-size: 12px;
+	font-weight: 600;
+	margin-right: 8px;
+	vertical-align: middle;
+}
+
+.fixoaugu-badge-good { background: #edfaef; color: #008a20; }
+.fixoaugu-badge-warning { background: #fcf3e0; color: #996800; }
+.fixoaugu-badge-critical { background: #fde8e8; color: #b32d2e; }
+.fixoaugu-badge-muted { background: #f0f0f1; color: #50575e; }
+
+.fixoaugu-table code {
+	font-size: 12px;
+}
+
+.fixoaugu-table .button-small {
+	margin-left: 4px;
+}
